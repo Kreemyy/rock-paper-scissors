@@ -61,7 +61,7 @@ function playGame() {
   playRound(getHumanChoice(), getComputerChoice());
   playRound(getHumanChoice(), getComputerChoice());
 
-  let score = `${playerScore} - ${computerScore}`;
+  let score = `You ${playerScore} - ${computerScore} Computer`;
   console.log(score);
   if (playerScore > computerScore) {
     console.log("You win!");
